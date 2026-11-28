@@ -2,17 +2,19 @@ package edu.cofc.cs.cardsim;
 
 public class Deck extends LinkedList {
 
+    private void shuffle(){
+    ////
+    }
+
     public Deck(){
-        this.cards = new LinkedList();
         populateDeck();
         shuffle();
     }
 
     private void populateDeck(){
-        cards = new LinkedList[52];
-        for(Suit suit:Suit.values()){
-            for(Rank rank: Rank.values()){
-                cards.add(new Card(suit, rank, size));
+        for(Card.Suit suit:Card.Suit.values()){
+            for(Card.Rank rank: Card.Rank.values()){
+                add(new Card(suit.name(), rank.name(), size));
             }
 
         }
