@@ -8,7 +8,7 @@ public class Card {
 
     public enum Suit{HEARTS, DIAMONDS, SPADES, CLUBS};
 
-    public enum Rank{ACE, TWO, THREE, FOUR, FIVE, SIX, SEVEN, EIGHT, NINE, TEN, JACK, QUEEN, KING, JOKER}
+    public enum Rank{ACE, TWO, THREE, FOUR, FIVE, SIX, SEVEN, EIGHT, NINE, TEN, JACK, QUEEN, KING}
 
     public Card(String suit, String rank, int value){
         this.suit = suit;

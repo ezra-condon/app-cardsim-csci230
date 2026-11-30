@@ -2,7 +2,7 @@ package edu.cofc.cs.cardsim;
 
 public class Deck extends LinkedList {
 
-    private void shuffle(){
+    public void shuffle(){
     ////
     }
 
