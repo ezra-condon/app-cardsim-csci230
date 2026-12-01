@@ -31,12 +31,31 @@ public class Hand {
 
     //public boolean isBusted() //to check if a hand's total card value is over 21
     //int totalValue = 0;
-    //for(int i = 0; i < 11; i++){ //redirects nextSlot to next open array spot
+    //for(int i = 0; i < 11; i++){ //counts throught the cards in a hand
     //    if(hand[i]!=null){
     //        totalValue += hand[i].getValue();        
     //        }
     //    }
     //if(totalValue > 21){
+    //    return true;
+    //    }
+    //return false;
+
+    //public boolean isBlackjack() //to check if a hand's total card value is 21
+    //                               or the first two cards in the hand is, but not only, an ace and a ten or face card
+    //int totalValue = 0;
+    //for(int i = 0; i < 11; i++){ //counts throught the cards in a hand
+    //    if(hand[i]!=null){
+    //        totalValue += hand[i].getValue();        
+    //        }
+    //    }
+    //if(hand[0].getRank() == ACE && hand[1].getRank() == (TEN || JACK || QUEEN || KING)){
+    //    return true;
+    //    }
+    //if(hand[0].getRank() == (TEN || JACK || QUEEN || KING) && hand[1].getRank() == ACE){
+    //    return true;
+    //    }
+    //else if(totalValue == 21){
     //    return true;
     //    }
     //return false;
