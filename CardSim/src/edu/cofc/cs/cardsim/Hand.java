@@ -73,21 +73,22 @@ public class Hand {
             }
         }
 
-    
-    if(hand[0].getRank().equals("ACE")){
-        switch(hand[1].getRank()){
-            case "TEN": return true;
-            case "JACK": return true;
-            case "QUEEN": return true;
-            case "KING": return true;
+    if(size>1){
+        if(hand[0].getRank().equals("ACE")){
+            switch(hand[1].getRank()){
+                case "TEN": return true;
+                case "JACK": return true;
+                case "QUEEN": return true;
+                case "KING": return true;
+            }
         }
-    }
-    if(hand[1].getRank().equals("ACE")){
-        switch(hand[0].getRank()){
-            case "TEN": return true;
-            case "JACK": return true;
-            case "QUEEN": return true;
-            case "KING": return true;
+        if(hand[1].getRank().equals("ACE")){
+            switch(hand[0].getRank()){
+                case "TEN": return true;
+                case "JACK": return true;
+                case "QUEEN": return true;
+                case "KING": return true;
+            }
         }
     }
 
