@@ -8,7 +8,7 @@ public class Pile extends LinkedList {
     public Card pop(){
         if(size > 0){
             Card returned = first;
-            first = returned.getNext; 
+            first = returned.next; 
             size--;
             return returned;
         }
@@ -23,7 +23,7 @@ public class Pile extends LinkedList {
     }
 
     public void push(Card newCard){
-        first.getPrevious = newCard;
+        first.previous = newCard;
         first = newCard;
         size++;
     }
