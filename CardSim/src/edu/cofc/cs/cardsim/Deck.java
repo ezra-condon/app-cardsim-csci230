@@ -35,6 +35,13 @@ public class Deck extends LinkedList {
         }
     }
 
+    public Card draw(){
+        Card drawnCard = first;
+        first = first.next;
+        size--;
+        return drawnCard;
+    }
+
     public Deck(){
         populateDeck();
         shuffle();
