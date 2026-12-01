@@ -1,4 +1,5 @@
 package edu.cofc.cs.cardsim;
+import java.util.Scanner;
 /**
  * @author 
  * Ezra Condon (ezra-condon)
@@ -6,7 +7,7 @@ package edu.cofc.cs.cardsim;
  * Zaniyah Ward (zaniyah-w)
  */
 public class App {
-    import java.util.Scanner;
+    
 
     public static void main(String[] args) {
         Scanner scanner = new Scanner(System.in);
@@ -14,10 +15,10 @@ public class App {
         deck.shuffle();
 
         Hand player_hand = new Hand();
-        player_hand.add(cards);
+        player_hand.drawCard(deck.draw());
 
         Hand dealer_hand = new Hand();
-        dealer_hand.add(cards);
+        dealer_hand.drawCard(deck.draw());
 
         //iterating upon player and requests if player wants to continue drawing cards or not
         while (!player_hand.isBusted() && !player_hand.isBlackjack()) {
@@ -25,7 +26,7 @@ public class App {
             String input = scanner.nextLine();
             System.out.println();
             if (input.equalsIgnoreCase("Hit")) {
-                player_hand.drawCard();
+                player_hand.drawCard(deck.draw());
             }
             if (input.equalsIgnoreCase("Stay")) {
                 break;
@@ -35,7 +36,7 @@ public class App {
         
         //loops through the dealer until their total hand is greater or equal to 16
         while (!dealer_hand.isBusted() && !dealer_hand.isBlackjack()) {
-            dealer_hand.drawCard();
+            dealer_hand.drawCard(deck.draw());
             if (dealer_hand.getValue() >= 16) {
                 break;
             }
