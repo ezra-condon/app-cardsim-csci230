@@ -18,7 +18,7 @@ public class Deck extends LinkedList {
             Card[] newArray = new Card[size];
             for(int i = 0; i < size;){
                 int fillSlot = rand.nextInt(size);
-                if(newArray[fillSlot]!=null){
+                if(newArray[fillSlot]==null){
                     newArray[fillSlot] = oldArray[i];
                     i++;
                 }
@@ -26,10 +26,12 @@ public class Deck extends LinkedList {
 
             //put back into linked list
             currentCard = newArray[0];
-            for(int i = 0; i < size; i++){
-                currentCard.next = newArray[i+1];
-                currentCard = newArray[i+1];
+            first = newArray[0];
+            for(int i = 1; i < size; i++){
+                currentCard.next = newArray[i];
+                currentCard = newArray[i];
             }
+            currentCard.next = null;
         }
     }
 
