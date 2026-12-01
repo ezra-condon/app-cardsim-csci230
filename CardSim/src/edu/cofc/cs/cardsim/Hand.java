@@ -72,15 +72,28 @@ public class Hand {
             totalValue += hand[i].getValue();        
             }
         }
-    if(hand[0].getRank() == ACE && hand[1].getRank() == (TEN || JACK || QUEEN || KING)){
-        return true;
+
+    
+    if(hand[0].getRank().equals("ACE")){
+        switch(hand[1].getRank()){
+            case "TEN": return true;
+            case "JACK": return true;
+            case "QUEEN": return true;
+            case "KING": return true;
         }
-    if(hand[0].getRank() == (TEN || JACK || QUEEN || KING) && hand[1].getRank() == ACE){
-        return true;
+    }
+    if(hand[1].getRank().equals("ACE")){
+        switch(hand[0].getRank()){
+            case "TEN": return true;
+            case "JACK": return true;
+            case "QUEEN": return true;
+            case "KING": return true;
         }
-    else if(totalValue == 21){
+    }
+
+    if(totalValue == 21){
         return true;
-        }
+    }
     return false;
     }
 }
