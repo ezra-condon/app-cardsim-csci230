@@ -33,7 +33,7 @@ public class Hand {
     //int totalValue = 0;
     //for(int i = 0; i < 11; i++){ //redirects nextSlot to next open array spot
     //    if(hand[i]!=null){
-    //        totalValue += hand[i].value;        
+    //        totalValue += hand[i].getValue();        
     //        }
     //    }
     //if(totalValue > 21){
