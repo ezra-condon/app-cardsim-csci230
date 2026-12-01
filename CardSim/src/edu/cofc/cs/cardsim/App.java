@@ -17,7 +17,7 @@ public class App {
         Hand player_hand = new Hand();
         player_hand.drawCard(deck.draw());
         System.out.println("\n\n");
-        System.out.println("Hand total is: "+player_hand.getValue());
+        System.out.println("Your hand total is: "+player_hand.getValue());
 
         Hand dealer_hand = new Hand();
         dealer_hand.drawCard(deck.draw());
@@ -25,14 +25,14 @@ public class App {
         System.out.println("The dealer draws a face-down card.");
 
         player_hand.drawCard(deck.draw());
-        System.out.println("Hand total is: "+player_hand.getValue());
+        System.out.println("Your hand total is: "+player_hand.getValue());
 
         dealer_hand.drawCard(deck.draw());
         System.out.println("Dealer's visible hand total is: "+(dealer_hand.getValue()-facedownVal));
 
         //iterating upon player and requests if player wants to continue drawing cards or not
         while (!player_hand.isBusted() && !player_hand.isBlackjack()) {
-            System.out.print("Hand total is: " + player_hand.getValue() + ". Hit or Stay: ");
+            System.out.print("Your hand total is: " + player_hand.getValue() + ". Hit or Stay: ");
             String input = scanner.nextLine();
             System.out.println();
             if (input.equalsIgnoreCase("Hit")) {
