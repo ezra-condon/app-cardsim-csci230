@@ -29,6 +29,7 @@ public abstract class LinkedList {
 
             current.next = card;
         }
+        card.next = null;
         size++;
     }
 }

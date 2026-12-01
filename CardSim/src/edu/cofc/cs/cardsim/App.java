@@ -7,7 +7,14 @@ package edu.cofc.cs.cardsim;
  */
 public class App {
     public static void main(String[] args) {
-        
+        Deck deck = new Deck();
+        deck.shuffle();
+
+        Hand player_hand = new Hand();
+        player_hand.add(cards);
+
+        Hand dealer_hand = new Hand();
+        dealer_hand.add(cards);
     }
 
 }
