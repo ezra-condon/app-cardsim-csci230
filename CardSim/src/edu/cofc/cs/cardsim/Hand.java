@@ -28,4 +28,16 @@ public class Hand {
     }
 
     //public void sortHand() //possibly use a sort function here to periodically sort hand?
+
+    //public boolean isBusted() //to check if a hand's total card value is over 21
+    //int totalValue = 0;
+    //for(int i = 0; i < 11; i++){ //redirects nextSlot to next open array spot
+    //    if(hand[i]!=null){
+    //        totalValue += hand[i].value;        
+    //        }
+    //    }
+    //if(totalValue > 21){
+    //    return true;
+    //    }
+    //return false;
 }
