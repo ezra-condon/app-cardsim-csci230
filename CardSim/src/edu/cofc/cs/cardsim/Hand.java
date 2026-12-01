@@ -57,11 +57,14 @@ public class Hand {
         int totalValue = 0;
         for(int i = 0; i < 11; i++){ //counts throught the cards in a hand
             if(hand[i]!=null){
-            totalValue += hand[i].getValue();        
+                totalValue = totalValue + hand[i].getValue();        
             }
-        return true;
+        
         }
-    return false;
+        if(totalValue > 21){
+            return true;
+        }
+        return false;
     }
 
     public boolean isBlackjack(){ //to check if a hand's total card value is 21
